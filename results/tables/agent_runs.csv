@@ -1,0 +1,25 @@
+run,planner,setting,steps,failed_calls,best_NSC,best_NSCB,best_pipeline,weak_labels_trained,epochs_trained,SU_spent,planner_calls,prompt_tokens,completion_tokens,heldout_final_pipeline,heldout_test_NSC,heldout_test_NSCB,final_all_NSC,final_all_NSCB
+ds_t0_r1,deepseek-chat,temperature 0,14,4,0.9903,0.8835,MoA-trained 3 channels plain,moa,200,7.5,14,23000,1519,,,,,
+ds_t0_r2,deepseek-chat,temperature 0,11,3,0.9903,0.8835,MoA-trained 3 channels plain,moa,200,7.5,11,16775,1148,,,,,
+ds_t0_r3,deepseek-chat,temperature 0,11,3,0.9903,0.8835,MoA-trained 3 channels plain,moa,200,7.5,11,16775,1045,,,,,
+ds_t07_r1,deepseek-chat,temperature 0.7,14,2,0.9126,0.7379,untrained ViT 3 channels plain,compound,30,1.14,14,22488,1392,,,,,
+ds_t07_r2,deepseek-chat,temperature 0.7,11,2,0.9903,0.8835,MoA-trained 3 channels plain,moa,200,7.5,11,17047,1302,,,,,
+ds_t07_r3,deepseek-chat,temperature 0.7,14,1,0.9223,0.7767,compound-trained 3 channels plain,compound;moa,200,12.5,14,24321,1739,,,,,
+ds_nohint_r1,deepseek-chat,no hints,14,6,0.9223,0.6893,untrained ViT 3 channels per-channel L2,compound,100,2.5,14,19806,1503,,,,,
+ds_nohint_r2,deepseek-chat,no hints,14,3,0.9903,0.8835,MoA-trained 3 channels plain,moa,100;300,7.5,14,21907,1501,,,,,
+ds_nohint_r3,deepseek-chat,no hints,14,2,0.9320,0.6699,untrained ResNet-50 3 channels plain,compound,100,3.75,14,21014,1428,,,,,
+gpt_r1,gpt-5.5,standard,10,2,1.0000,0.8835,MoA-trained 3 channels plain,moa,400,15.0,10,14323,2239,,,,,
+gpt_r2,gpt-5.5,standard,12,2,0.9903,0.8835,MoA-trained 3 channels plain,moa;treatment,400,20.0,12,19048,4082,,,,,
+gpt_r3,gpt-5.5,standard,14,1,0.9903,0.8835,MoA-trained 3 channels plain,compound;moa,400,30.0,14,24601,3907,,,,,
+gpt_r4,gpt-5.5,standard,10,1,1.0000,0.8932,MoA-trained 3 channels plain,moa,400,15.0,10,14282,1990,,,,,
+gpt_r5,gpt-5.5,standard,10,1,1.0000,0.8932,MoA-trained 3 channels per-channel L2,moa,400,15.0,10,14284,1784,,,,,
+gpt_nohint_r1,gpt-5.5,no hints,14,0,1.0000,0.8835,MoA-trained DNA only plain,moa,400,15.0,14,20420,2726,,,,,
+gpt_nohint_r2,gpt-5.5,no hints,14,0,0.9903,0.8835,MoA-trained 3 channels plain,moa,400,15.0,14,20875,3338,,,,,
+ds_held_r1,deepseek-chat,held-out,14,2,0.9828,0.8793,MoA-trained 3 channels plain,moa,200;400,12.5,14,24058,1453,MoA-trained 3 channels plain,1.0000,0.8889,0.9903,0.8835
+ds_held_r2,deepseek-chat,held-out,14,3,0.8793,0.7414,untrained ViT 3 channels per-channel L2,compound;moa,100,5.0,14,25769,1713,untrained ViT 3 channels per-channel L2,0.9778,0.6222,0.9223,0.6893
+ds_held_r3,deepseek-chat,held-out,14,1,0.9828,0.8793,MoA-trained 3 channels plain,compound;moa,200,12.5,14,25250,1722,MoA-trained 3 channels plain,1.0000,0.8889,0.9903,0.8835
+ds_heldck_r1,deepseek-chat,held-out + checkpoint reporting,10,1,0.8793,0.7414,untrained ViT 3 channels per-channel L2,compound,200,7.5,10,19616,1309,untrained ViT 3 channels per-channel L2,0.9778,0.6222,0.9223,0.6893
+ds_heldck_r2,deepseek-chat,held-out + checkpoint reporting,14,0,0.8793,0.7414,untrained ViT 3 channels per-channel L2,compound,100,3.75,14,32799,1735,untrained ViT 3 channels per-channel L2,0.9778,0.6222,0.9223,0.6893
+ds_heldck_r3,deepseek-chat,held-out + checkpoint reporting,14,2,0.9310,0.8448,MoA-trained DNA only epoch 51 plain,moa,100,3.75,14,29585,1741,MoA-trained DNA only epoch 51 plain,0.9556,0.5778,0.9417,0.7282
+gpt_heldck_r1,gpt-5.5,held-out + checkpoint reporting,14,0,1.0000,0.8793,MoA-trained 3 channels per-channel L2,compound;moa,400,30.0,14,34428,3530,MoA-trained 3 channels per-channel L2,0.9778,0.8889,0.9903,0.8835
+gpt_heldck_r2,gpt-5.5,held-out + checkpoint reporting,14,0,0.9483,0.7759,compound-trained 3 channels epoch 1 per-channel L2,compound;moa,400,25.0,14,31503,3632,compound-trained 3 channels epoch 1 per-channel L2,1.0000,0.6444,0.9709,0.7184
