@@ -214,6 +214,12 @@ def main():
         if cache_root:
             cand = (Path(cache_root) / f"{args.weak_label[0]}{args.epochs}_s0" /
                     f"train_{args.channel}_{args.weak_label}")
+            if (cand / "STARTED").exists() and not (cand / "DONE").exists():
+                import time as _t
+                for _ in range(24 * 60):          # identical run in progress: wait for it
+                    if (cand / "DONE").exists():
+                        break
+                    _t.sleep(60)
             if (cand / "DONE").exists():
                 cached = cand
         if cached is not None:
