@@ -70,7 +70,7 @@ def worker(g, slot):
         if ep and stf.exists() and not (tdir / "DONE").exists():
             try:
                 os.kill(int(stf.read_text().split()[0]), 0); say("skip running", tag); continue
-            except (OSError, ValueError):
+            except (OSError, ValueError, IndexError):
                 pass
         if ep:
             with LOCKS[g]:
